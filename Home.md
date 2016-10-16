@@ -3,6 +3,7 @@
 KeePassX
 
 * No built-in cloud sync
+* Doesn't keep track of when passwords were created
 
 LastPass
 
